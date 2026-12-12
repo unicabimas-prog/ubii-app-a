@@ -37,7 +37,7 @@
       
       
       <form class="form-container" action="procesar.php" method="POST" id="loginForm">
-        <input id="username" name="username" type="email" class="input-field" placeholder="Usuario/Correo electrónico" required>
+        <input id="username" name="username" type="email" class="input-field" placeholder="Correo electrónico" required>
         <input
           id="password"
           name="password"
